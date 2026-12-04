@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Usuário não encontrado." xml:space="preserve"><value>Kullanıcı bulunamadı.</value></data>
+  <data name="Livro não encontrado." xml:space="preserve"><value>Kitap bulunamadı.</value></data>
+  <data name="Livros não encontrados." xml:space="preserve"><value>Hiç kitap bulunamadı.</value></data>
+  <data name="O nome é obrigatório." xml:space="preserve"><value>Ad zorunludur.</value></data>
+  <data name="O nome deve ter no máximo 200 caracteres." xml:space="preserve"><value>Ad en fazla 200 karakter olabilir.</value></data>
+  <data name="Tipo físico inválido." xml:space="preserve"><value>Geçersiz basılı kitap formatı.</value></data>
+  <data name="Tipo digital inválido." xml:space="preserve"><value>Geçersiz dijital platform.</value></data>
+  <data name="Tipo de áudio inválido." xml:space="preserve"><value>Geçersiz sesli kitap platformu.</value></data>
+  <data name="Tipo de livro inválido." xml:space="preserve"><value>Geçersiz kitap türü.</value></data>
+  <data name="Status de leitura inválido." xml:space="preserve"><value>Geçersiz okuma durumu.</value></data>
+  <data name="O valor não pode ser negativo." xml:space="preserve"><value>Fiyat negatif olamaz.</value></data>
+  <data name="O número de páginas deve ser maior que zero." xml:space="preserve"><value>Sayfa sayısı sıfırdan büyük olmalıdır.</value></data>
+  <data name="O link deve ser uma URL válida." xml:space="preserve"><value>Bağlantı geçerli bir URL olmalıdır.</value></data>
+  <data name="O email é obrigatório." xml:space="preserve"><value>E-posta zorunludur.</value></data>
+  <data name="Idioma inválido." xml:space="preserve"><value>Geçersiz dil.</value></data>
+  <data name="Categoria inválida." xml:space="preserve"><value>Geçersiz kategori.</value></data>
+  <data name="A senha é obrigatória." xml:space="preserve"><value>Şifre zorunludur.</value></data>
+  <data name="A meta semanal deve ser entre 1 minuto e 168 horas (uma semana)." xml:space="preserve"><value>Haftalık hedef 1 dakika ile 168 saat (bir hafta) arasında olmalıdır.</value></data>
+  <data name="A avaliação deve estar entre 0 e 5." xml:space="preserve"><value>Puan 0 ile 5 arasında olmalıdır.</value></data>
+  <data name="Email ou senha inválidos." xml:space="preserve"><value>E-posta veya şifre hatalı.</value></data>
+  <data name="Nenhuma imagem foi enviada." xml:space="preserve"><value>Hiç resim gönderilmedi.</value></data>
+  <data name="Formato inválido. Envie uma imagem JPG, PNG ou WEBP." xml:space="preserve"><value>Geçersiz format. JPG, PNG veya WEBP resim gönderin.</value></data>
+  <data name="A imagem deve ter no máximo 2 MB." xml:space="preserve"><value>Resim en fazla 2 MB olabilir.</value></data>
+  <data name="Livro deletado com sucesso." xml:space="preserve"><value>Kitap başarıyla silindi.</value></data>
+  <data name="Os minutos devem ser entre 1 e 1440 (24 horas)." xml:space="preserve"><value>Dakika 1 ile 1440 (24 saat) arasında olmalıdır.</value></data>
+  <data name="O livro é obrigatório." xml:space="preserve"><value>Kitap zorunludur.</value></data>
+  <data name="O email deve ter no máximo 254 caracteres." xml:space="preserve"><value>E-posta en fazla 254 karakter olabilir.</value></data>
+  <data name="Email inválido." xml:space="preserve"><value>Geçersiz e-posta.</value></data>
+  <data name="A senha deve ter entre 8 e 100 caracteres." xml:space="preserve"><value>Şifre 8 ile 100 karakter arasında olmalıdır.</value></data>
+  <data name="Já existe um usuário com este email." xml:space="preserve"><value>Bu e-posta ile kayıtlı bir kullanıcı zaten var.</value></data>
+  <data name="O idioma é obrigatório." xml:space="preserve"><value>Dil zorunludur.</value></data>
+  <data name="Idioma não suportado." xml:space="preserve"><value>Dil desteklenmiyor.</value></data>
+  <data name="Capa atualizada com sucesso." xml:space="preserve"><value>Kapak başarıyla güncellendi.</value></data>
+  <data name="Foto atualizada com sucesso." xml:space="preserve"><value>Fotoğraf başarıyla güncellendi.</value></data>
+  <data name="Leitura registrada com sucesso." xml:space="preserve"><value>Okuma oturumu başarıyla kaydedildi.</value></data>
+  <data name="Livro atualizado com sucesso." xml:space="preserve"><value>Kitap başarıyla güncellendi.</value></data>
+  <data name="Livro cadastrado com sucesso." xml:space="preserve"><value>Kitap başarıyla eklendi.</value></data>
+  <data name="Livro exibido com sucesso." xml:space="preserve"><value>Kitap başarıyla getirildi.</value></data>
+  <data name="Livros listados com sucesso." xml:space="preserve"><value>Kitaplar başarıyla listelendi.</value></data>
+  <data name="Login realizado com sucesso." xml:space="preserve"><value>Giriş başarılı.</value></data>
+  <data name="Resumo semanal exibido com sucesso." xml:space="preserve"><value>Haftalık özet başarıyla getirildi.</value></data>
+  <data name="Usuário atualizado com sucesso." xml:space="preserve"><value>Kullanıcı başarıyla güncellendi.</value></data>
+  <data name="Usuário cadastrado com sucesso." xml:space="preserve"><value>Kullanıcı başarıyla kaydedildi.</value></data>
+  <data name="Usuário exibido com sucesso." xml:space="preserve"><value>Kullanıcı başarıyla getirildi.</value></data>
+</root>

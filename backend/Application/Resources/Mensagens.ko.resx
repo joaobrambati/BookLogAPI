@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Usuário não encontrado." xml:space="preserve"><value>사용자를 찾을 수 없습니다.</value></data>
+  <data name="Livro não encontrado." xml:space="preserve"><value>책을 찾을 수 없습니다.</value></data>
+  <data name="Livros não encontrados." xml:space="preserve"><value>책이 없습니다.</value></data>
+  <data name="O nome é obrigatório." xml:space="preserve"><value>이름은 필수입니다.</value></data>
+  <data name="O nome deve ter no máximo 200 caracteres." xml:space="preserve"><value>이름은 최대 200자까지 입력할 수 있습니다.</value></data>
+  <data name="Tipo físico inválido." xml:space="preserve"><value>종이책 형식이 올바르지 않습니다.</value></data>
+  <data name="Tipo digital inválido." xml:space="preserve"><value>전자책 플랫폼이 올바르지 않습니다.</value></data>
+  <data name="Tipo de áudio inválido." xml:space="preserve"><value>오디오북 플랫폼이 올바르지 않습니다.</value></data>
+  <data name="Tipo de livro inválido." xml:space="preserve"><value>책 유형이 올바르지 않습니다.</value></data>
+  <data name="Status de leitura inválido." xml:space="preserve"><value>독서 상태가 올바르지 않습니다.</value></data>
+  <data name="O valor não pode ser negativo." xml:space="preserve"><value>가격은 음수일 수 없습니다.</value></data>
+  <data name="O número de páginas deve ser maior que zero." xml:space="preserve"><value>페이지 수는 0보다 커야 합니다.</value></data>
+  <data name="O link deve ser uma URL válida." xml:space="preserve"><value>링크는 유효한 URL이어야 합니다.</value></data>
+  <data name="O email é obrigatório." xml:space="preserve"><value>이메일은 필수입니다.</value></data>
+  <data name="Idioma inválido." xml:space="preserve"><value>언어가 올바르지 않습니다.</value></data>
+  <data name="Categoria inválida." xml:space="preserve"><value>카테고리가 올바르지 않습니다.</value></data>
+  <data name="A senha é obrigatória." xml:space="preserve"><value>비밀번호는 필수입니다.</value></data>
+  <data name="A meta semanal deve ser entre 1 minuto e 168 horas (uma semana)." xml:space="preserve"><value>주간 목표는 1분에서 168시간(일주일) 사이여야 합니다.</value></data>
+  <data name="A avaliação deve estar entre 0 e 5." xml:space="preserve"><value>평점은 0에서 5 사이여야 합니다.</value></data>
+  <data name="Email ou senha inválidos." xml:space="preserve"><value>이메일 또는 비밀번호가 올바르지 않습니다.</value></data>
+  <data name="Nenhuma imagem foi enviada." xml:space="preserve"><value>이미지가 전송되지 않았습니다.</value></data>
+  <data name="Formato inválido. Envie uma imagem JPG, PNG ou WEBP." xml:space="preserve"><value>형식이 올바르지 않습니다. JPG, PNG 또는 WEBP 이미지를 보내 주세요.</value></data>
+  <data name="A imagem deve ter no máximo 2 MB." xml:space="preserve"><value>이미지는 최대 2MB까지 가능합니다.</value></data>
+  <data name="Livro deletado com sucesso." xml:space="preserve"><value>책이 삭제되었습니다.</value></data>
+  <data name="Os minutos devem ser entre 1 e 1440 (24 horas)." xml:space="preserve"><value>분은 1에서 1440(24시간) 사이여야 합니다.</value></data>
+  <data name="O livro é obrigatório." xml:space="preserve"><value>책은 필수입니다.</value></data>
+  <data name="O email deve ter no máximo 254 caracteres." xml:space="preserve"><value>이메일은 최대 254자까지 입력할 수 있습니다.</value></data>
+  <data name="Email inválido." xml:space="preserve"><value>이메일이 올바르지 않습니다.</value></data>
+  <data name="A senha deve ter entre 8 e 100 caracteres." xml:space="preserve"><value>비밀번호는 8자에서 100자 사이여야 합니다.</value></data>
+  <data name="Já existe um usuário com este email." xml:space="preserve"><value>이 이메일을 사용하는 사용자가 이미 있습니다.</value></data>
+  <data name="O idioma é obrigatório." xml:space="preserve"><value>언어는 필수입니다.</value></data>
+  <data name="Idioma não suportado." xml:space="preserve"><value>지원하지 않는 언어입니다.</value></data>
+  <data name="Capa atualizada com sucesso." xml:space="preserve"><value>표지가 업데이트되었습니다.</value></data>
+  <data name="Foto atualizada com sucesso." xml:space="preserve"><value>사진이 업데이트되었습니다.</value></data>
+  <data name="Leitura registrada com sucesso." xml:space="preserve"><value>독서 기록이 저장되었습니다.</value></data>
+  <data name="Livro atualizado com sucesso." xml:space="preserve"><value>책이 업데이트되었습니다.</value></data>
+  <data name="Livro cadastrado com sucesso." xml:space="preserve"><value>책이 추가되었습니다.</value></data>
+  <data name="Livro exibido com sucesso." xml:space="preserve"><value>책을 불러왔습니다.</value></data>
+  <data name="Livros listados com sucesso." xml:space="preserve"><value>책 목록을 불러왔습니다.</value></data>
+  <data name="Login realizado com sucesso." xml:space="preserve"><value>로그인되었습니다.</value></data>
+  <data name="Resumo semanal exibido com sucesso." xml:space="preserve"><value>주간 요약을 불러왔습니다.</value></data>
+  <data name="Usuário atualizado com sucesso." xml:space="preserve"><value>사용자 정보가 업데이트되었습니다.</value></data>
+  <data name="Usuário cadastrado com sucesso." xml:space="preserve"><value>회원가입이 완료되었습니다.</value></data>
+  <data name="Usuário exibido com sucesso." xml:space="preserve"><value>사용자 정보를 불러왔습니다.</value></data>
+</root>

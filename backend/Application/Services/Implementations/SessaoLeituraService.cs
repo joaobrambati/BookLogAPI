@@ -3,7 +3,9 @@ using Application.Response;
 using Application.Services.Interfaces;
 using AutoMapper;
 using Domain.Entities;
+using Application.Resources;
 using Infrastructure.Repositories.Interfaces;
+using Microsoft.Extensions.Localization;
 
 namespace Application.Services.Implementations;
 
@@ -16,13 +18,15 @@ public class SessaoLeituraService : ISessaoLeituraService
     private readonly ILivroRepository _livroRepository;
     private readonly IUsuarioRepository _usuarioRepository;
     private readonly IMapper _mapper;
+    private readonly IStringLocalizer<Mensagens> _localizer;
 
-    public SessaoLeituraService(ISessaoLeituraRepository repository, ILivroRepository livroRepository, IUsuarioRepository usuarioRepository, IMapper mapper)
+    public SessaoLeituraService(ISessaoLeituraRepository repository, ILivroRepository livroRepository, IUsuarioRepository usuarioRepository, IMapper mapper, IStringLocalizer<Mensagens> localizer)
     {
         _repository = repository;
         _livroRepository = livroRepository;
         _usuarioRepository = usuarioRepository;
         _mapper = mapper;
+        _localizer = localizer;
     }
 
     public async Task<Response<SessaoLeituraDto>> Registrar(CreateSessaoLeituraDto dto, int usuarioId)
@@ -32,7 +36,7 @@ public class SessaoLeituraService : ISessaoLeituraService
             var livro = await _livroRepository.GetById(dto.LivroId);
 
             if (livro is null || livro.UsuarioId != usuarioId)
-                return Response<SessaoLeituraDto>.NotFound("Livro não encontrado.");
+                return Response<SessaoLeituraDto>.NotFound(_localizer["Livro não encontrado."]);
 
             var sessao = _mapper.Map<SessaoLeitura>(dto);
             sessao.UsuarioId = usuarioId;
@@ -43,7 +47,7 @@ public class SessaoLeituraService : ISessaoLeituraService
 
             var sessaoMapeada = _mapper.Map<SessaoLeituraDto>(sessao);
 
-            return Response<SessaoLeituraDto>.Success(sessaoMapeada, "Leitura registrada com sucesso.");
+            return Response<SessaoLeituraDto>.Success(sessaoMapeada, _localizer["Leitura registrada com sucesso."]);
         }
         catch (Exception ex)
         {
@@ -58,7 +62,7 @@ public class SessaoLeituraService : ISessaoLeituraService
             var usuario = await _usuarioRepository.GetById(usuarioId);
 
             if (usuario is null)
-                return Response<ResumoSemanalDto>.NotFound("Usuário não encontrado.");
+                return Response<ResumoSemanalDto>.NotFound(_localizer["Usuário não encontrado."]);
 
             // Segunda-feira da semana atual (no horário de Brasília)
             var hoje = DateOnly.FromDateTime(TimeZoneInfo.ConvertTimeFromUtc(DateTime.UtcNow, FusoBrasilia));
@@ -87,7 +91,7 @@ public class SessaoLeituraService : ISessaoLeituraService
                 Livros = livros
             };
 
-            return Response<ResumoSemanalDto>.Success(resumo, "Resumo semanal exibido com sucesso.");
+            return Response<ResumoSemanalDto>.Success(resumo, _localizer["Resumo semanal exibido com sucesso."]);
         }
         catch (Exception ex)
         {

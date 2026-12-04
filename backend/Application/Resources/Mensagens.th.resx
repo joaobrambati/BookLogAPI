@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Usuário não encontrado." xml:space="preserve"><value>ไม่พบผู้ใช้</value></data>
+  <data name="Livro não encontrado." xml:space="preserve"><value>ไม่พบหนังสือ</value></data>
+  <data name="Livros não encontrados." xml:space="preserve"><value>ไม่พบหนังสือใด ๆ</value></data>
+  <data name="O nome é obrigatório." xml:space="preserve"><value>ต้องระบุชื่อ</value></data>
+  <data name="O nome deve ter no máximo 200 caracteres." xml:space="preserve"><value>ชื่อต้องมีความยาวไม่เกิน 200 ตัวอักษร</value></data>
+  <data name="Tipo físico inválido." xml:space="preserve"><value>รูปแบบหนังสือเล่มไม่ถูกต้อง</value></data>
+  <data name="Tipo digital inválido." xml:space="preserve"><value>แพลตฟอร์มดิจิทัลไม่ถูกต้อง</value></data>
+  <data name="Tipo de áudio inválido." xml:space="preserve"><value>แพลตฟอร์มหนังสือเสียงไม่ถูกต้อง</value></data>
+  <data name="Tipo de livro inválido." xml:space="preserve"><value>ประเภทหนังสือไม่ถูกต้อง</value></data>
+  <data name="Status de leitura inválido." xml:space="preserve"><value>สถานะการอ่านไม่ถูกต้อง</value></data>
+  <data name="O valor não pode ser negativo." xml:space="preserve"><value>ราคาต้องไม่ติดลบ</value></data>
+  <data name="O número de páginas deve ser maior que zero." xml:space="preserve"><value>จำนวนหน้าต้องมากกว่าศูนย์</value></data>
+  <data name="O link deve ser uma URL válida." xml:space="preserve"><value>ลิงก์ต้องเป็น URL ที่ถูกต้อง</value></data>
+  <data name="O email é obrigatório." xml:space="preserve"><value>ต้องระบุอีเมล</value></data>
+  <data name="Idioma inválido." xml:space="preserve"><value>ภาษาไม่ถูกต้อง</value></data>
+  <data name="Categoria inválida." xml:space="preserve"><value>หมวดหมู่ไม่ถูกต้อง</value></data>
+  <data name="A senha é obrigatória." xml:space="preserve"><value>ต้องระบุรหัสผ่าน</value></data>
+  <data name="A meta semanal deve ser entre 1 minuto e 168 horas (uma semana)." xml:space="preserve"><value>เป้าหมายรายสัปดาห์ต้องอยู่ระหว่าง 1 นาทีถึง 168 ชั่วโมง (หนึ่งสัปดาห์)</value></data>
+  <data name="A avaliação deve estar entre 0 e 5." xml:space="preserve"><value>คะแนนต้องอยู่ระหว่าง 0 ถึง 5</value></data>
+  <data name="Email ou senha inválidos." xml:space="preserve"><value>อีเมลหรือรหัสผ่านไม่ถูกต้อง</value></data>
+  <data name="Nenhuma imagem foi enviada." xml:space="preserve"><value>ไม่ได้ส่งรูปภาพ</value></data>
+  <data name="Formato inválido. Envie uma imagem JPG, PNG ou WEBP." xml:space="preserve"><value>รูปแบบไม่ถูกต้อง กรุณาส่งรูปภาพ JPG, PNG หรือ WEBP</value></data>
+  <data name="A imagem deve ter no máximo 2 MB." xml:space="preserve"><value>รูปภาพต้องมีขนาดไม่เกิน 2 MB</value></data>
+  <data name="Livro deletado com sucesso." xml:space="preserve"><value>ลบหนังสือเรียบร้อยแล้ว</value></data>
+  <data name="Os minutos devem ser entre 1 e 1440 (24 horas)." xml:space="preserve"><value>จำนวนนาทีต้องอยู่ระหว่าง 1 ถึง 1440 (24 ชั่วโมง)</value></data>
+  <data name="O livro é obrigatório." xml:space="preserve"><value>ต้องระบุหนังสือ</value></data>
+  <data name="O email deve ter no máximo 254 caracteres." xml:space="preserve"><value>อีเมลต้องมีความยาวไม่เกิน 254 ตัวอักษร</value></data>
+  <data name="Email inválido." xml:space="preserve"><value>อีเมลไม่ถูกต้อง</value></data>
+  <data name="A senha deve ter entre 8 e 100 caracteres." xml:space="preserve"><value>รหัสผ่านต้องมีความยาว 8 ถึง 100 ตัวอักษร</value></data>
+  <data name="Já existe um usuário com este email." xml:space="preserve"><value>มีผู้ใช้ที่ใช้อีเมลนี้อยู่แล้ว</value></data>
+  <data name="O idioma é obrigatório." xml:space="preserve"><value>ต้องระบุภาษา</value></data>
+  <data name="Idioma não suportado." xml:space="preserve"><value>ไม่รองรับภาษานี้</value></data>
+  <data name="Capa atualizada com sucesso." xml:space="preserve"><value>อัปเดตปกเรียบร้อยแล้ว</value></data>
+  <data name="Foto atualizada com sucesso." xml:space="preserve"><value>อัปเดตรูปภาพเรียบร้อยแล้ว</value></data>
+  <data name="Leitura registrada com sucesso." xml:space="preserve"><value>บันทึกการอ่านเรียบร้อยแล้ว</value></data>
+  <data name="Livro atualizado com sucesso." xml:space="preserve"><value>อัปเดตหนังสือเรียบร้อยแล้ว</value></data>
+  <data name="Livro cadastrado com sucesso." xml:space="preserve"><value>เพิ่มหนังสือเรียบร้อยแล้ว</value></data>
+  <data name="Livro exibido com sucesso." xml:space="preserve"><value>ดึงข้อมูลหนังสือเรียบร้อยแล้ว</value></data>
+  <data name="Livros listados com sucesso." xml:space="preserve"><value>ดึงรายการหนังสือเรียบร้อยแล้ว</value></data>
+  <data name="Login realizado com sucesso." xml:space="preserve"><value>เข้าสู่ระบบเรียบร้อยแล้ว</value></data>
+  <data name="Resumo semanal exibido com sucesso." xml:space="preserve"><value>ดึงสรุปรายสัปดาห์เรียบร้อยแล้ว</value></data>
+  <data name="Usuário atualizado com sucesso." xml:space="preserve"><value>อัปเดตข้อมูลผู้ใช้เรียบร้อยแล้ว</value></data>
+  <data name="Usuário cadastrado com sucesso." xml:space="preserve"><value>ลงทะเบียนผู้ใช้เรียบร้อยแล้ว</value></data>
+  <data name="Usuário exibido com sucesso." xml:space="preserve"><value>ดึงข้อมูลผู้ใช้เรียบร้อยแล้ว</value></data>
+</root>

@@ -3,8 +3,10 @@ using Application.Response;
 using Application.Services.Interfaces;
 using AutoMapper;
 using Domain.Entities;
+using Application.Resources;
 using Infrastructure.Repositories.Interfaces;
 using Microsoft.AspNetCore.Identity;
+using Microsoft.Extensions.Localization;
 
 namespace Application.Services.Implementations;
 
@@ -14,13 +16,15 @@ public class AuthService : IAuthService
     private readonly ITokenService _tokenService;
     private readonly IPasswordHasher<Usuario> _passwordHasher;
     private readonly IMapper _mapper;
+    private readonly IStringLocalizer<Mensagens> _localizer;
 
-    public AuthService(IUsuarioRepository usuarioRepository, ITokenService tokenService, IPasswordHasher<Usuario> passwordHasher, IMapper mapper)
+    public AuthService(IUsuarioRepository usuarioRepository, ITokenService tokenService, IPasswordHasher<Usuario> passwordHasher, IMapper mapper, IStringLocalizer<Mensagens> localizer)
     {
         _usuarioRepository = usuarioRepository;
         _tokenService = tokenService;
         _passwordHasher = passwordHasher;
         _mapper = mapper;
+        _localizer = localizer;
     }
 
     public async Task<Response<AuthResponseDto>> Registrar(RegistrarDto dto)
@@ -32,7 +36,7 @@ public class AuthService : IAuthService
             var usuarioExistente = await _usuarioRepository.GetByEmail(dto.Email);
 
             if (usuarioExistente is not null)
-                return Response<AuthResponseDto>.Error("Já existe um usuário com este email.");
+                return Response<AuthResponseDto>.Error(_localizer["Já existe um usuário com este email."]);
 
             var usuario = _mapper.Map<Usuario>(dto);
             usuario.SenhaHash = _passwordHasher.HashPassword(usuario, dto.Senha);
@@ -40,7 +44,7 @@ public class AuthService : IAuthService
             await _usuarioRepository.Create(usuario);
             await _usuarioRepository.SaveChangesAsync();
 
-            return Response<AuthResponseDto>.Success(GerarResposta(usuario), "Usuário cadastrado com sucesso.");
+            return Response<AuthResponseDto>.Success(GerarResposta(usuario), _localizer["Usuário cadastrado com sucesso."]);
         }
         catch (Exception ex)
         {
@@ -57,14 +61,14 @@ public class AuthService : IAuthService
             var usuario = await _usuarioRepository.GetByEmail(email);
 
             if (usuario is null || usuario.SenhaHash is null)
-                return Response<AuthResponseDto>.Error("Email ou senha inválidos.");
+                return Response<AuthResponseDto>.Error(_localizer["Email ou senha inválidos."]);
 
             var resultado = _passwordHasher.VerifyHashedPassword(usuario, usuario.SenhaHash, dto.Senha);
 
             if (resultado == PasswordVerificationResult.Failed)
-                return Response<AuthResponseDto>.Error("Email ou senha inválidos.");
+                return Response<AuthResponseDto>.Error(_localizer["Email ou senha inválidos."]);
 
-            return Response<AuthResponseDto>.Success(GerarResposta(usuario), "Login realizado com sucesso.");
+            return Response<AuthResponseDto>.Success(GerarResposta(usuario), _localizer["Login realizado com sucesso."]);
         }
         catch (Exception ex)
         {

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Usuário não encontrado." xml:space="preserve"><value>ব্যবহারকারী পাওয়া যায়নি।</value></data>
+  <data name="Livro não encontrado." xml:space="preserve"><value>বই পাওয়া যায়নি।</value></data>
+  <data name="Livros não encontrados." xml:space="preserve"><value>কোনো বই পাওয়া যায়নি।</value></data>
+  <data name="O nome é obrigatório." xml:space="preserve"><value>নাম আবশ্যক।</value></data>
+  <data name="O nome deve ter no máximo 200 caracteres." xml:space="preserve"><value>নাম সর্বোচ্চ 200 অক্ষরের হতে পারে।</value></data>
+  <data name="Tipo físico inválido." xml:space="preserve"><value>মুদ্রিত বইয়ের ফরম্যাট অবৈধ।</value></data>
+  <data name="Tipo digital inválido." xml:space="preserve"><value>ডিজিটাল প্ল্যাটফর্ম অবৈধ।</value></data>
+  <data name="Tipo de áudio inválido." xml:space="preserve"><value>অডিও প্ল্যাটফর্ম অবৈধ।</value></data>
+  <data name="Tipo de livro inválido." xml:space="preserve"><value>বইয়ের ধরন অবৈধ।</value></data>
+  <data name="Status de leitura inválido." xml:space="preserve"><value>পড়ার অবস্থা অবৈধ।</value></data>
+  <data name="O valor não pode ser negativo." xml:space="preserve"><value>মূল্য ঋণাত্মক হতে পারে না।</value></data>
+  <data name="O número de páginas deve ser maior que zero." xml:space="preserve"><value>পৃষ্ঠা সংখ্যা শূন্যের চেয়ে বেশি হতে হবে।</value></data>
+  <data name="O link deve ser uma URL válida." xml:space="preserve"><value>লিংকটি একটি বৈধ URL হতে হবে।</value></data>
+  <data name="O email é obrigatório." xml:space="preserve"><value>ইমেল আবশ্যক।</value></data>
+  <data name="Idioma inválido." xml:space="preserve"><value>ভাষা অবৈধ।</value></data>
+  <data name="Categoria inválida." xml:space="preserve"><value>বিভাগ অবৈধ।</value></data>
+  <data name="A senha é obrigatória." xml:space="preserve"><value>পাসওয়ার্ড আবশ্যক।</value></data>
+  <data name="A meta semanal deve ser entre 1 minuto e 168 horas (uma semana)." xml:space="preserve"><value>সাপ্তাহিক লক্ষ্য 1 মিনিট থেকে 168 ঘণ্টার (এক সপ্তাহ) মধ্যে হতে হবে।</value></data>
+  <data name="A avaliação deve estar entre 0 e 5." xml:space="preserve"><value>রেটিং 0 থেকে 5-এর মধ্যে হতে হবে।</value></data>
+  <data name="Email ou senha inválidos." xml:space="preserve"><value>ইমেল বা পাসওয়ার্ড ভুল।</value></data>
+  <data name="Nenhuma imagem foi enviada." xml:space="preserve"><value>কোনো ছবি পাঠানো হয়নি।</value></data>
+  <data name="Formato inválido. Envie uma imagem JPG, PNG ou WEBP." xml:space="preserve"><value>ফরম্যাট অবৈধ। একটি JPG, PNG বা WEBP ছবি পাঠান।</value></data>
+  <data name="A imagem deve ter no máximo 2 MB." xml:space="preserve"><value>ছবির আকার সর্বোচ্চ 2 MB হতে পারে।</value></data>
+  <data name="Livro deletado com sucesso." xml:space="preserve"><value>বই সফলভাবে মুছে ফেলা হয়েছে।</value></data>
+  <data name="Os minutos devem ser entre 1 e 1440 (24 horas)." xml:space="preserve"><value>মিনিট 1 থেকে 1440 (24 ঘণ্টা)-এর মধ্যে হতে হবে।</value></data>
+  <data name="O livro é obrigatório." xml:space="preserve"><value>বই আবশ্যক।</value></data>
+  <data name="O email deve ter no máximo 254 caracteres." xml:space="preserve"><value>ইমেল সর্বোচ্চ 254 অক্ষরের হতে পারে।</value></data>
+  <data name="Email inválido." xml:space="preserve"><value>ইমেল অবৈধ।</value></data>
+  <data name="A senha deve ter entre 8 e 100 caracteres." xml:space="preserve"><value>পাসওয়ার্ড 8 থেকে 100 অক্ষরের মধ্যে হতে হবে।</value></data>
+  <data name="Já existe um usuário com este email." xml:space="preserve"><value>এই ইমেল দিয়ে ইতিমধ্যে একজন ব্যবহারকারী আছেন।</value></data>
+  <data name="O idioma é obrigatório." xml:space="preserve"><value>ভাষা আবশ্যক।</value></data>
+  <data name="Idioma não suportado." xml:space="preserve"><value>এই ভাষাটি সমর্থিত নয়।</value></data>
+  <data name="Capa atualizada com sucesso." xml:space="preserve"><value>প্রচ্ছদ সফলভাবে আপডেট হয়েছে।</value></data>
+  <data name="Foto atualizada com sucesso." xml:space="preserve"><value>ছবি সফলভাবে আপডেট হয়েছে।</value></data>
+  <data name="Leitura registrada com sucesso." xml:space="preserve"><value>পড়ার সেশন সফলভাবে সংরক্ষিত হয়েছে।</value></data>
+  <data name="Livro atualizado com sucesso." xml:space="preserve"><value>বই সফলভাবে আপডেট হয়েছে।</value></data>
+  <data name="Livro cadastrado com sucesso." xml:space="preserve"><value>বই সফলভাবে যোগ করা হয়েছে।</value></data>
+  <data name="Livro exibido com sucesso." xml:space="preserve"><value>বই সফলভাবে পাওয়া গেছে।</value></data>
+  <data name="Livros listados com sucesso." xml:space="preserve"><value>বইয়ের তালিকা সফলভাবে পাওয়া গেছে।</value></data>
+  <data name="Login realizado com sucesso." xml:space="preserve"><value>সফলভাবে লগ ইন হয়েছে।</value></data>
+  <data name="Resumo semanal exibido com sucesso." xml:space="preserve"><value>সাপ্তাহিক সারাংশ সফলভাবে পাওয়া গেছে।</value></data>
+  <data name="Usuário atualizado com sucesso." xml:space="preserve"><value>ব্যবহারকারী সফলভাবে আপডেট হয়েছে।</value></data>
+  <data name="Usuário cadastrado com sucesso." xml:space="preserve"><value>ব্যবহারকারী সফলভাবে নিবন্ধিত হয়েছে।</value></data>
+  <data name="Usuário exibido com sucesso." xml:space="preserve"><value>ব্যবহারকারী সফলভাবে পাওয়া গেছে।</value></data>
+</root>

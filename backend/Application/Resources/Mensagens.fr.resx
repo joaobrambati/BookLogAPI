@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Usuário não encontrado." xml:space="preserve"><value>Utilisateur introuvable.</value></data>
+  <data name="Livro não encontrado." xml:space="preserve"><value>Livre introuvable.</value></data>
+  <data name="Livros não encontrados." xml:space="preserve"><value>Aucun livre trouvé.</value></data>
+  <data name="O nome é obrigatório." xml:space="preserve"><value>Le nom est obligatoire.</value></data>
+  <data name="O nome deve ter no máximo 200 caracteres." xml:space="preserve"><value>Le nom doit contenir au maximum 200 caractères.</value></data>
+  <data name="Tipo físico inválido." xml:space="preserve"><value>Format physique invalide.</value></data>
+  <data name="Tipo digital inválido." xml:space="preserve"><value>Plateforme numérique invalide.</value></data>
+  <data name="Tipo de áudio inválido." xml:space="preserve"><value>Plateforme audio invalide.</value></data>
+  <data name="Tipo de livro inválido." xml:space="preserve"><value>Type de livre invalide.</value></data>
+  <data name="Status de leitura inválido." xml:space="preserve"><value>Statut de lecture invalide.</value></data>
+  <data name="O valor não pode ser negativo." xml:space="preserve"><value>Le prix ne peut pas être négatif.</value></data>
+  <data name="O número de páginas deve ser maior que zero." xml:space="preserve"><value>Le nombre de pages doit être supérieur à zéro.</value></data>
+  <data name="O link deve ser uma URL válida." xml:space="preserve"><value>Le lien doit être une URL valide.</value></data>
+  <data name="O email é obrigatório." xml:space="preserve"><value>L'e-mail est obligatoire.</value></data>
+  <data name="Idioma inválido." xml:space="preserve"><value>Langue invalide.</value></data>
+  <data name="Categoria inválida." xml:space="preserve"><value>Catégorie invalide.</value></data>
+  <data name="A senha é obrigatória." xml:space="preserve"><value>Le mot de passe est obligatoire.</value></data>
+  <data name="A meta semanal deve ser entre 1 minuto e 168 horas (uma semana)." xml:space="preserve"><value>L'objectif hebdomadaire doit être compris entre 1 minute et 168 heures (une semaine).</value></data>
+  <data name="A avaliação deve estar entre 0 e 5." xml:space="preserve"><value>La note doit être comprise entre 0 et 5.</value></data>
+  <data name="Email ou senha inválidos." xml:space="preserve"><value>E-mail ou mot de passe invalide.</value></data>
+  <data name="Nenhuma imagem foi enviada." xml:space="preserve"><value>Aucune image n'a été envoyée.</value></data>
+  <data name="Formato inválido. Envie uma imagem JPG, PNG ou WEBP." xml:space="preserve"><value>Format invalide. Envoyez une image JPG, PNG ou WEBP.</value></data>
+  <data name="A imagem deve ter no máximo 2 MB." xml:space="preserve"><value>L'image ne doit pas dépasser 2 Mo.</value></data>
+  <data name="Livro deletado com sucesso." xml:space="preserve"><value>Livre supprimé avec succès.</value></data>
+  <data name="Os minutos devem ser entre 1 e 1440 (24 horas)." xml:space="preserve"><value>Les minutes doivent être comprises entre 1 et 1440 (24 heures).</value></data>
+  <data name="O livro é obrigatório." xml:space="preserve"><value>Le livre est obligatoire.</value></data>
+  <data name="O email deve ter no máximo 254 caracteres." xml:space="preserve"><value>L'e-mail doit contenir au maximum 254 caractères.</value></data>
+  <data name="Email inválido." xml:space="preserve"><value>E-mail invalide.</value></data>
+  <data name="A senha deve ter entre 8 e 100 caracteres." xml:space="preserve"><value>Le mot de passe doit contenir entre 8 et 100 caractères.</value></data>
+  <data name="Já existe um usuário com este email." xml:space="preserve"><value>Un utilisateur avec cet e-mail existe déjà.</value></data>
+  <data name="O idioma é obrigatório." xml:space="preserve"><value>La langue est obligatoire.</value></data>
+  <data name="Idioma não suportado." xml:space="preserve"><value>Langue non prise en charge.</value></data>
+  <data name="Capa atualizada com sucesso." xml:space="preserve"><value>Couverture mise à jour avec succès.</value></data>
+  <data name="Foto atualizada com sucesso." xml:space="preserve"><value>Photo mise à jour avec succès.</value></data>
+  <data name="Leitura registrada com sucesso." xml:space="preserve"><value>Session de lecture enregistrée avec succès.</value></data>
+  <data name="Livro atualizado com sucesso." xml:space="preserve"><value>Livre mis à jour avec succès.</value></data>
+  <data name="Livro cadastrado com sucesso." xml:space="preserve"><value>Livre ajouté avec succès.</value></data>
+  <data name="Livro exibido com sucesso." xml:space="preserve"><value>Livre récupéré avec succès.</value></data>
+  <data name="Livros listados com sucesso." xml:space="preserve"><value>Livres listés avec succès.</value></data>
+  <data name="Login realizado com sucesso." xml:space="preserve"><value>Connexion réussie.</value></data>
+  <data name="Resumo semanal exibido com sucesso." xml:space="preserve"><value>Résumé hebdomadaire récupéré avec succès.</value></data>
+  <data name="Usuário atualizado com sucesso." xml:space="preserve"><value>Utilisateur mis à jour avec succès.</value></data>
+  <data name="Usuário cadastrado com sucesso." xml:space="preserve"><value>Utilisateur inscrit avec succès.</value></data>
+  <data name="Usuário exibido com sucesso." xml:space="preserve"><value>Utilisateur récupéré avec succès.</value></data>
+</root>

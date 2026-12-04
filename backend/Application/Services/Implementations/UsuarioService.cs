@@ -3,9 +3,11 @@ using Application.Helpers;
 using Application.Response;
 using Application.Services.Interfaces;
 using AutoMapper;
+using Application.Resources;
 using Infrastructure.Repositories.Interfaces;
 using Infrastructure.Storage.Interfaces;
 using Microsoft.AspNetCore.Http;
+using Microsoft.Extensions.Localization;
 
 namespace Application.Services.Implementations;
 
@@ -14,12 +16,14 @@ public class UsuarioService : IUsuarioService
     private readonly IUsuarioRepository _repository;
     private readonly IArmazenamentoService _armazenamento;
     private readonly IMapper _mapper;
+    private readonly IStringLocalizer<Mensagens> _localizer;
 
-    public UsuarioService(IUsuarioRepository repository, IArmazenamentoService armazenamento, IMapper mapper)
+    public UsuarioService(IUsuarioRepository repository, IArmazenamentoService armazenamento, IMapper mapper, IStringLocalizer<Mensagens> localizer)
     {
         _repository = repository;
         _armazenamento = armazenamento;
         _mapper = mapper;
+        _localizer = localizer;
     }
 
     public async Task<Response<UsuarioDto>> GetById(int id)
@@ -29,11 +33,11 @@ public class UsuarioService : IUsuarioService
             var usuario = await _repository.GetById(id);
 
             if (usuario is null)
-                return Response<UsuarioDto>.NotFound("Usuário não encontrado.");
+                return Response<UsuarioDto>.NotFound(_localizer["Usuário não encontrado."]);
 
             var usuarioMapeado = _mapper.Map<UsuarioDto>(usuario);
 
-            return Response<UsuarioDto>.Success(usuarioMapeado, "Usuário exibido com sucesso.");
+            return Response<UsuarioDto>.Success(usuarioMapeado, _localizer["Usuário exibido com sucesso."]);
         }
         catch (Exception ex)
         {
@@ -48,7 +52,7 @@ public class UsuarioService : IUsuarioService
             var usuario = await _repository.GetById(id);
 
             if (usuario is null)
-                return Response<UsuarioDto>.NotFound("Usuário não encontrado.");
+                return Response<UsuarioDto>.NotFound(_localizer["Usuário não encontrado."]);
 
             _mapper.Map(dto, usuario);
 
@@ -57,7 +61,7 @@ public class UsuarioService : IUsuarioService
 
             var usuarioMapeado = _mapper.Map<UsuarioDto>(usuario);
 
-            return Response<UsuarioDto>.Success(usuarioMapeado, "Usuário atualizado com sucesso.");
+            return Response<UsuarioDto>.Success(usuarioMapeado, _localizer["Usuário atualizado com sucesso."]);
         }
         catch (Exception ex)
         {
@@ -72,12 +76,12 @@ public class UsuarioService : IUsuarioService
             var erroImagem = ImagemHelper.Validar(arquivo);
 
             if (erroImagem is not null)
-                return Response<UsuarioDto>.Error(erroImagem);
+                return Response<UsuarioDto>.Error(_localizer[erroImagem]);
 
             var usuario = await _repository.GetById(id);
 
             if (usuario is null)
-                return Response<UsuarioDto>.NotFound("Usuário não encontrado.");
+                return Response<UsuarioDto>.NotFound(_localizer["Usuário não encontrado."]);
 
             var caminho = $"usuarios/{id}/{ImagemHelper.GerarNomeArquivo(arquivo)}";
 
@@ -98,7 +102,7 @@ public class UsuarioService : IUsuarioService
 
             var usuarioMapeado = _mapper.Map<UsuarioDto>(usuario);
 
-            return Response<UsuarioDto>.Success(usuarioMapeado, "Foto atualizada com sucesso.");
+            return Response<UsuarioDto>.Success(usuarioMapeado, _localizer["Foto atualizada com sucesso."]);
         }
         catch (Exception ex)
         {

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Usuário não encontrado." xml:space="preserve"><value>User not found.</value></data>
+  <data name="Livro não encontrado." xml:space="preserve"><value>Book not found.</value></data>
+  <data name="Livros não encontrados." xml:space="preserve"><value>No books found.</value></data>
+  <data name="O nome é obrigatório." xml:space="preserve"><value>Name is required.</value></data>
+  <data name="O nome deve ter no máximo 200 caracteres." xml:space="preserve"><value>Name must be at most 200 characters.</value></data>
+  <data name="Tipo físico inválido." xml:space="preserve"><value>Invalid physical format.</value></data>
+  <data name="Tipo digital inválido." xml:space="preserve"><value>Invalid digital platform.</value></data>
+  <data name="Tipo de áudio inválido." xml:space="preserve"><value>Invalid audio platform.</value></data>
+  <data name="Tipo de livro inválido." xml:space="preserve"><value>Invalid book type.</value></data>
+  <data name="Status de leitura inválido." xml:space="preserve"><value>Invalid reading status.</value></data>
+  <data name="O valor não pode ser negativo." xml:space="preserve"><value>Price cannot be negative.</value></data>
+  <data name="O número de páginas deve ser maior que zero." xml:space="preserve"><value>Number of pages must be greater than zero.</value></data>
+  <data name="O link deve ser uma URL válida." xml:space="preserve"><value>Link must be a valid URL.</value></data>
+  <data name="O email é obrigatório." xml:space="preserve"><value>Email is required.</value></data>
+  <data name="Idioma inválido." xml:space="preserve"><value>Invalid language.</value></data>
+  <data name="Categoria inválida." xml:space="preserve"><value>Invalid category.</value></data>
+  <data name="A senha é obrigatória." xml:space="preserve"><value>Password is required.</value></data>
+  <data name="A meta semanal deve ser entre 1 minuto e 168 horas (uma semana)." xml:space="preserve"><value>Weekly goal must be between 1 minute and 168 hours (one week).</value></data>
+  <data name="A avaliação deve estar entre 0 e 5." xml:space="preserve"><value>Rating must be between 0 and 5.</value></data>
+  <data name="Email ou senha inválidos." xml:space="preserve"><value>Invalid email or password.</value></data>
+  <data name="Nenhuma imagem foi enviada." xml:space="preserve"><value>No image was uploaded.</value></data>
+  <data name="Formato inválido. Envie uma imagem JPG, PNG ou WEBP." xml:space="preserve"><value>Invalid format. Upload a JPG, PNG or WEBP image.</value></data>
+  <data name="A imagem deve ter no máximo 2 MB." xml:space="preserve"><value>Image must be at most 2 MB.</value></data>
+  <data name="Livro deletado com sucesso." xml:space="preserve"><value>Book deleted successfully.</value></data>
+  <data name="Os minutos devem ser entre 1 e 1440 (24 horas)." xml:space="preserve"><value>Minutes must be between 1 and 1440 (24 hours).</value></data>
+  <data name="O livro é obrigatório." xml:space="preserve"><value>Book is required.</value></data>
+  <data name="O email deve ter no máximo 254 caracteres." xml:space="preserve"><value>Email must be at most 254 characters.</value></data>
+  <data name="Email inválido." xml:space="preserve"><value>Invalid email.</value></data>
+  <data name="A senha deve ter entre 8 e 100 caracteres." xml:space="preserve"><value>Password must be between 8 and 100 characters.</value></data>
+  <data name="Já existe um usuário com este email." xml:space="preserve"><value>A user with this email already exists.</value></data>
+  <data name="O idioma é obrigatório." xml:space="preserve"><value>Language is required.</value></data>
+  <data name="Idioma não suportado." xml:space="preserve"><value>Unsupported language.</value></data>
+  <data name="Capa atualizada com sucesso." xml:space="preserve"><value>Cover updated successfully.</value></data>
+  <data name="Foto atualizada com sucesso." xml:space="preserve"><value>Photo updated successfully.</value></data>
+  <data name="Leitura registrada com sucesso." xml:space="preserve"><value>Reading session logged successfully.</value></data>
+  <data name="Livro atualizado com sucesso." xml:space="preserve"><value>Book updated successfully.</value></data>
+  <data name="Livro cadastrado com sucesso." xml:space="preserve"><value>Book added successfully.</value></data>
+  <data name="Livro exibido com sucesso." xml:space="preserve"><value>Book retrieved successfully.</value></data>
+  <data name="Livros listados com sucesso." xml:space="preserve"><value>Books listed successfully.</value></data>
+  <data name="Login realizado com sucesso." xml:space="preserve"><value>Logged in successfully.</value></data>
+  <data name="Resumo semanal exibido com sucesso." xml:space="preserve"><value>Weekly summary retrieved successfully.</value></data>
+  <data name="Usuário atualizado com sucesso." xml:space="preserve"><value>User updated successfully.</value></data>
+  <data name="Usuário cadastrado com sucesso." xml:space="preserve"><value>User registered successfully.</value></data>
+  <data name="Usuário exibido com sucesso." xml:space="preserve"><value>User retrieved successfully.</value></data>
+</root>

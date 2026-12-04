@@ -5,6 +5,8 @@ using Microsoft.EntityFrameworkCore;
 using Application.Extensions;
 using Infrastructure.Extensions;
 using Application.Mapping;
+using Application.Helpers;
+using Application.Resources;
 using BookLogApi.OpenApi;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.IdentityModel.Tokens;
@@ -16,8 +18,13 @@ var builder = WebApplication.CreateBuilder(args);
 // NumberHandling.Strict: números no JSON só como número (não como texto "3").
 // Sem isso, o OpenAPI do .NET 10 descreve ids como "integer | string" e o Swagger UI
 // acusa "Required field is not provided" mesmo com o campo preenchido.
+builder.Services.AddLocalization();
+
 builder.Services.AddControllers()
-    .AddJsonOptions(options => options.JsonSerializerOptions.NumberHandling = JsonNumberHandling.Strict);
+    .AddJsonOptions(options => options.JsonSerializerOptions.NumberHandling = JsonNumberHandling.Strict)
+    // Mensagens de validação dos DTOs (ErrorMessage) também são traduzidas pelos arquivos Mensagens.*.resx
+    .AddDataAnnotationsLocalization(options =>
+        options.DataAnnotationLocalizerProvider = (_, factory) => factory.Create(typeof(Mensagens)));
 builder.Services.ConfigureHttpJsonOptions(options => options.SerializerOptions.NumberHandling = JsonNumberHandling.Strict);
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
 builder.Services.AddOpenApi(options =>
@@ -84,6 +91,13 @@ if (app.Environment.IsDevelopment())
 }
 
 app.UseHttpsRedirection();
+
+// Idioma das mensagens da API: vem do header Accept-Language (o front envia o idioma do usuário).
+// Idioma não suportado ou sem header: português.
+app.UseRequestLocalization(options => options
+    .SetDefaultCulture(IdiomaHelper.Padrao)
+    .AddSupportedCultures(IdiomaHelper.Suportados)
+    .AddSupportedUICultures(IdiomaHelper.Suportados));
 
 app.UseCors("Front");
 

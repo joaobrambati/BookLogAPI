@@ -8,4 +8,5 @@ public class UsuarioDto
     public string Email { get; set; } = null!;
     public string? FotoUrl { get; set; }
     public int? MetaSemanalMinutos { get; set; }
+    public string IdiomaPreferido { get; set; } = null!;
 }

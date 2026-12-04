@@ -4,9 +4,11 @@ using Application.Response;
 using Application.Services.Interfaces;
 using AutoMapper;
 using Domain.Entities;
+using Application.Resources;
 using Infrastructure.Repositories.Interfaces;
 using Infrastructure.Storage.Interfaces;
 using Microsoft.AspNetCore.Http;
+using Microsoft.Extensions.Localization;
 
 namespace Application.Services.Implementations;
 
@@ -16,13 +18,15 @@ public class LivroService : ILivroService
     private readonly IUsuarioRepository _usuarioRepository;
     private readonly IArmazenamentoService _armazenamento;
     private readonly IMapper _mapper;
+    private readonly IStringLocalizer<Mensagens> _localizer;
 
-    public LivroService(ILivroRepository repository, IUsuarioRepository usuarioRepository, IArmazenamentoService armazenamento, IMapper mapper)
+    public LivroService(ILivroRepository repository, IUsuarioRepository usuarioRepository, IArmazenamentoService armazenamento, IMapper mapper, IStringLocalizer<Mensagens> localizer)
     {
         _repository = repository;
         _usuarioRepository = usuarioRepository;
         _armazenamento = armazenamento;
         _mapper = mapper;
+        _localizer = localizer;
     }
 
     public async Task<Response<List<LivroDto>>> GetAll(int usuarioId)
@@ -32,11 +36,11 @@ public class LivroService : ILivroService
             var livros = await _repository.GetAll(usuarioId);
 
             if (!livros.Any())
-                return Response<List<LivroDto>>.NotFound("Livros não encontrados.");
+                return Response<List<LivroDto>>.NotFound(_localizer["Livros não encontrados."]);
 
             var livrosMapeados = _mapper.Map<List<LivroDto>>(livros);
 
-            return Response<List<LivroDto>>.Success(livrosMapeados, "Livros listados com sucesso.", livrosMapeados.Count);
+            return Response<List<LivroDto>>.Success(livrosMapeados, _localizer["Livros listados com sucesso."], livrosMapeados.Count);
         }
         catch (Exception ex)
         {
@@ -51,11 +55,11 @@ public class LivroService : ILivroService
             var livro = await _repository.GetById(id);
 
             if (livro is null || livro.UsuarioId != usuarioId)
-                return Response<LivroDto>.NotFound("Livro não encontrado.");
+                return Response<LivroDto>.NotFound(_localizer["Livro não encontrado."]);
 
             var livroMapeado = _mapper.Map<LivroDto>(livro);
 
-            return Response<LivroDto>.Success(livroMapeado, "Livro exibido com sucesso.");
+            return Response<LivroDto>.Success(livroMapeado, _localizer["Livro exibido com sucesso."]);
         }
         catch (Exception ex)
         {
@@ -70,7 +74,7 @@ public class LivroService : ILivroService
             var usuario = await _usuarioRepository.GetById(usuarioId);
 
             if (usuario is null)
-                return Response<LivroDto>.NotFound("Usuário não encontrado.");
+                return Response<LivroDto>.NotFound(_localizer["Usuário não encontrado."]);
 
             var livro = _mapper.Map<Livro>(dto);
             livro.UsuarioId = usuarioId;
@@ -80,7 +84,7 @@ public class LivroService : ILivroService
 
             var livroMapeado = _mapper.Map<LivroDto>(livro);
 
-            return Response<LivroDto>.Success(livroMapeado, "Livro cadastrado com sucesso.");
+            return Response<LivroDto>.Success(livroMapeado, _localizer["Livro cadastrado com sucesso."]);
         }
         catch (Exception ex)
         {
@@ -95,7 +99,7 @@ public class LivroService : ILivroService
             var livro = await _repository.GetById(id);
 
             if (livro is null || livro.UsuarioId != usuarioId)
-                return Response<LivroDto>.NotFound("Livro não encontrado.");
+                return Response<LivroDto>.NotFound(_localizer["Livro não encontrado."]);
 
             _mapper.Map(dto, livro);
 
@@ -104,7 +108,7 @@ public class LivroService : ILivroService
 
             var livroMapeado = _mapper.Map<LivroDto>(livro);
 
-            return Response<LivroDto>.Success(livroMapeado, "Livro atualizado com sucesso.");
+            return Response<LivroDto>.Success(livroMapeado, _localizer["Livro atualizado com sucesso."]);
         }
         catch (Exception ex)
         {
@@ -119,7 +123,7 @@ public class LivroService : ILivroService
             var livro = await _repository.GetById(id);
 
             if (livro is null || livro.UsuarioId != usuarioId)
-                return new Response<bool> { Status = false, Message = "Livro não encontrado." };
+                return new Response<bool> { Status = false, Message = _localizer["Livro não encontrado."] };
 
             _repository.Delete(livro);
             await _repository.SaveChangesAsync();
@@ -130,7 +134,7 @@ public class LivroService : ILivroService
                 try { await _armazenamento.Remover(livro.CapaUrl); } catch { }
             }
 
-            return new Response<bool> { Status = true, Message = "Livro deletado com sucesso." };
+            return new Response<bool> { Status = true, Message = _localizer["Livro deletado com sucesso."] };
         }
         catch (Exception ex)
         {
@@ -145,12 +149,12 @@ public class LivroService : ILivroService
             var erroImagem = ImagemHelper.Validar(arquivo);
 
             if (erroImagem is not null)
-                return Response<LivroDto>.Error(erroImagem);
+                return Response<LivroDto>.Error(_localizer[erroImagem]);
 
             var livro = await _repository.GetById(id);
 
             if (livro is null || livro.UsuarioId != usuarioId)
-                return Response<LivroDto>.NotFound("Livro não encontrado.");
+                return Response<LivroDto>.NotFound(_localizer["Livro não encontrado."]);
 
             var caminho = $"livros/{usuarioId}/{id}/{ImagemHelper.GerarNomeArquivo(arquivo)}";
 
@@ -171,7 +175,7 @@ public class LivroService : ILivroService
 
             var livroMapeado = _mapper.Map<LivroDto>(livro);
 
-            return Response<LivroDto>.Success(livroMapeado, "Capa atualizada com sucesso.");
+            return Response<LivroDto>.Success(livroMapeado, _localizer["Capa atualizada com sucesso."]);
         }
         catch (Exception ex)
         {

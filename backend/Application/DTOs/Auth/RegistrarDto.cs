@@ -1,3 +1,4 @@
+using Application.Helpers;
 using System.ComponentModel.DataAnnotations;
 
 namespace Application.DTOs.Auth;
@@ -19,4 +20,8 @@ public class RegistrarDto
 
     [Range(1, 10080, ErrorMessage = "A meta semanal deve ser entre 1 minuto e 168 horas (uma semana).")]
     public int? MetaSemanalMinutos { get; set; }
+
+    [Required(ErrorMessage = "O idioma é obrigatório.")]
+    [IdiomaSuportado(ErrorMessage = "Idioma não suportado.")]
+    public string IdiomaPreferido { get; set; } = IdiomaHelper.Padrao;
 }

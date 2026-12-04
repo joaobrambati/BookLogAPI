@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Usuário não encontrado." xml:space="preserve"><value>ユーザーが見つかりません。</value></data>
+  <data name="Livro não encontrado." xml:space="preserve"><value>本が見つかりません。</value></data>
+  <data name="Livros não encontrados." xml:space="preserve"><value>本が見つかりませんでした。</value></data>
+  <data name="O nome é obrigatório." xml:space="preserve"><value>名前は必須です。</value></data>
+  <data name="O nome deve ter no máximo 200 caracteres." xml:space="preserve"><value>名前は200文字以内で入力してください。</value></data>
+  <data name="Tipo físico inválido." xml:space="preserve"><value>紙の本の形式が無効です。</value></data>
+  <data name="Tipo digital inválido." xml:space="preserve"><value>電子書籍のプラットフォームが無効です。</value></data>
+  <data name="Tipo de áudio inválido." xml:space="preserve"><value>オーディオブックのプラットフォームが無効です。</value></data>
+  <data name="Tipo de livro inválido." xml:space="preserve"><value>本の種類が無効です。</value></data>
+  <data name="Status de leitura inválido." xml:space="preserve"><value>読書ステータスが無効です。</value></data>
+  <data name="O valor não pode ser negativo." xml:space="preserve"><value>価格をマイナスにすることはできません。</value></data>
+  <data name="O número de páginas deve ser maior que zero." xml:space="preserve"><value>ページ数は0より大きくしてください。</value></data>
+  <data name="O link deve ser uma URL válida." xml:space="preserve"><value>リンクは有効なURLである必要があります。</value></data>
+  <data name="O email é obrigatório." xml:space="preserve"><value>メールアドレスは必須です。</value></data>
+  <data name="Idioma inválido." xml:space="preserve"><value>言語が無効です。</value></data>
+  <data name="Categoria inválida." xml:space="preserve"><value>カテゴリーが無効です。</value></data>
+  <data name="A senha é obrigatória." xml:space="preserve"><value>パスワードは必須です。</value></data>
+  <data name="A meta semanal deve ser entre 1 minuto e 168 horas (uma semana)." xml:space="preserve"><value>週間目標は1分から168時間（1週間）の間で設定してください。</value></data>
+  <data name="A avaliação deve estar entre 0 e 5." xml:space="preserve"><value>評価は0から5の間で入力してください。</value></data>
+  <data name="Email ou senha inválidos." xml:space="preserve"><value>メールアドレスまたはパスワードが正しくありません。</value></data>
+  <data name="Nenhuma imagem foi enviada." xml:space="preserve"><value>画像が送信されていません。</value></data>
+  <data name="Formato inválido. Envie uma imagem JPG, PNG ou WEBP." xml:space="preserve"><value>形式が無効です。JPG、PNG、WEBPの画像を送信してください。</value></data>
+  <data name="A imagem deve ter no máximo 2 MB." xml:space="preserve"><value>画像のサイズは2MB以下にしてください。</value></data>
+  <data name="Livro deletado com sucesso." xml:space="preserve"><value>本を削除しました。</value></data>
+  <data name="Os minutos devem ser entre 1 e 1440 (24 horas)." xml:space="preserve"><value>分数は1から1440（24時間）の間で入力してください。</value></data>
+  <data name="O livro é obrigatório." xml:space="preserve"><value>本は必須です。</value></data>
+  <data name="O email deve ter no máximo 254 caracteres." xml:space="preserve"><value>メールアドレスは254文字以内で入力してください。</value></data>
+  <data name="Email inválido." xml:space="preserve"><value>メールアドレスが無効です。</value></data>
+  <data name="A senha deve ter entre 8 e 100 caracteres." xml:space="preserve"><value>パスワードは8文字以上100文字以内で入力してください。</value></data>
+  <data name="Já existe um usuário com este email." xml:space="preserve"><value>このメールアドレスのユーザーは既に存在します。</value></data>
+  <data name="O idioma é obrigatório." xml:space="preserve"><value>言語は必須です。</value></data>
+  <data name="Idioma não suportado." xml:space="preserve"><value>この言語はサポートされていません。</value></data>
+  <data name="Capa atualizada com sucesso." xml:space="preserve"><value>表紙を更新しました。</value></data>
+  <data name="Foto atualizada com sucesso." xml:space="preserve"><value>写真を更新しました。</value></data>
+  <data name="Leitura registrada com sucesso." xml:space="preserve"><value>読書記録を保存しました。</value></data>
+  <data name="Livro atualizado com sucesso." xml:space="preserve"><value>本を更新しました。</value></data>
+  <data name="Livro cadastrado com sucesso." xml:space="preserve"><value>本を追加しました。</value></data>
+  <data name="Livro exibido com sucesso." xml:space="preserve"><value>本を取得しました。</value></data>
+  <data name="Livros listados com sucesso." xml:space="preserve"><value>本の一覧を取得しました。</value></data>
+  <data name="Login realizado com sucesso." xml:space="preserve"><value>ログインしました。</value></data>
+  <data name="Resumo semanal exibido com sucesso." xml:space="preserve"><value>週間サマリーを取得しました。</value></data>
+  <data name="Usuário atualizado com sucesso." xml:space="preserve"><value>ユーザー情報を更新しました。</value></data>
+  <data name="Usuário cadastrado com sucesso." xml:space="preserve"><value>ユーザー登録が完了しました。</value></data>
+  <data name="Usuário exibido com sucesso." xml:space="preserve"><value>ユーザー情報を取得しました。</value></data>
+</root>

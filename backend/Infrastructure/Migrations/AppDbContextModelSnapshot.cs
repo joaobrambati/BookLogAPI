@@ -148,6 +148,10 @@ namespace Infrastructure.Migrations
                     b.Property<string>("FotoUrl")
                         .HasColumnType("text");
 
+                    b.Property<string>("IdiomaPreferido")
+                        .IsRequired()
+                        .HasColumnType("text");
+
                     b.Property<int?>("MetaSemanalMinutos")
                         .HasColumnType("integer");
 

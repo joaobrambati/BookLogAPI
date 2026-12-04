@@ -11,4 +11,5 @@ public class Usuario
     public string? SenhaHash { get; set; }
     public string? FotoUrl { get; set; }
     public int? MetaSemanalMinutos { get; set; }
+    public string IdiomaPreferido { get; set; } = "pt-BR";
 }
