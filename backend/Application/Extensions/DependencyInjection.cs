@@ -12,6 +12,7 @@ public static class DependencyInjection
     {
         services.AddScoped<ILivroService, LivroService>();
         services.AddScoped<IUsuarioService, UsuarioService>();
+        services.AddScoped<ISessaoLeituraService, SessaoLeituraService>();
         services.AddScoped<IAuthService, AuthService>();
         services.AddScoped<ITokenService, TokenService>();
         services.AddScoped<IPasswordHasher<Usuario>, PasswordHasher<Usuario>>();

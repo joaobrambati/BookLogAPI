@@ -12,6 +12,7 @@ public static class DependencyInjection
     {
         services.AddScoped<ILivroRepository, LivroRepository>();
         services.AddScoped<IUsuarioRepository, UsuarioRepository>();
+        services.AddScoped<ISessaoLeituraRepository, SessaoLeituraRepository>();
 
         services.AddHttpClient<IArmazenamentoService, SupabaseArmazenamentoService>();
 
