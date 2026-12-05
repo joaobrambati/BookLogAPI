@@ -148,6 +148,9 @@ namespace Infrastructure.Migrations
                     b.Property<string>("FotoUrl")
                         .HasColumnType("text");
 
+                    b.Property<string>("GoogleId")
+                        .HasColumnType("text");
+
                     b.Property<string>("IdiomaPreferido")
                         .IsRequired()
                         .HasColumnType("text");
@@ -165,6 +168,9 @@ namespace Infrastructure.Migrations
                     b.HasKey("Id");
 
                     b.HasIndex("Email")
+                        .IsUnique();
+
+                    b.HasIndex("GoogleId")
                         .IsUnique();
 
                     b.ToTable("Usuarios");

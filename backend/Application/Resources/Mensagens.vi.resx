@@ -48,4 +48,6 @@
   <data name="Usuário atualizado com sucesso." xml:space="preserve"><value>Đã cập nhật người dùng thành công.</value></data>
   <data name="Usuário cadastrado com sucesso." xml:space="preserve"><value>Đã đăng ký người dùng thành công.</value></data>
   <data name="Usuário exibido com sucesso." xml:space="preserve"><value>Đã lấy thông tin người dùng thành công.</value></data>
+  <data name="Login com Google inválido." xml:space="preserve"><value>Đăng nhập bằng Google không hợp lệ.</value></data>
+  <data name="O token do Google é obrigatório." xml:space="preserve"><value>Token Google là bắt buộc.</value></data>
 </root>

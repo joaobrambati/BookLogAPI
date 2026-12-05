@@ -48,4 +48,6 @@
   <data name="Usuário atualizado com sucesso." xml:space="preserve"><value>อัปเดตข้อมูลผู้ใช้เรียบร้อยแล้ว</value></data>
   <data name="Usuário cadastrado com sucesso." xml:space="preserve"><value>ลงทะเบียนผู้ใช้เรียบร้อยแล้ว</value></data>
   <data name="Usuário exibido com sucesso." xml:space="preserve"><value>ดึงข้อมูลผู้ใช้เรียบร้อยแล้ว</value></data>
+  <data name="Login com Google inválido." xml:space="preserve"><value>การเข้าสู่ระบบด้วย Google ไม่ถูกต้อง</value></data>
+  <data name="O token do Google é obrigatório." xml:space="preserve"><value>ต้องระบุโทเค็น Google</value></data>
 </root>

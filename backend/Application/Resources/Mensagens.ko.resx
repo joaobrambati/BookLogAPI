@@ -48,4 +48,6 @@
   <data name="Usuário atualizado com sucesso." xml:space="preserve"><value>사용자 정보가 업데이트되었습니다.</value></data>
   <data name="Usuário cadastrado com sucesso." xml:space="preserve"><value>회원가입이 완료되었습니다.</value></data>
   <data name="Usuário exibido com sucesso." xml:space="preserve"><value>사용자 정보를 불러왔습니다.</value></data>
+  <data name="Login com Google inválido." xml:space="preserve"><value>Google 로그인이 올바르지 않습니다.</value></data>
+  <data name="O token do Google é obrigatório." xml:space="preserve"><value>Google 토큰은 필수입니다.</value></data>
 </root>

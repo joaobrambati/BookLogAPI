@@ -48,4 +48,6 @@
   <data name="Usuário atualizado com sucesso." xml:space="preserve"><value>ユーザー情報を更新しました。</value></data>
   <data name="Usuário cadastrado com sucesso." xml:space="preserve"><value>ユーザー登録が完了しました。</value></data>
   <data name="Usuário exibido com sucesso." xml:space="preserve"><value>ユーザー情報を取得しました。</value></data>
+  <data name="Login com Google inválido." xml:space="preserve"><value>Googleログインが無効です。</value></data>
+  <data name="O token do Google é obrigatório." xml:space="preserve"><value>Googleトークンは必須です。</value></data>
 </root>

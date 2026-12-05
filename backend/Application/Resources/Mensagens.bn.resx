@@ -48,4 +48,6 @@
   <data name="Usuário atualizado com sucesso." xml:space="preserve"><value>ব্যবহারকারী সফলভাবে আপডেট হয়েছে।</value></data>
   <data name="Usuário cadastrado com sucesso." xml:space="preserve"><value>ব্যবহারকারী সফলভাবে নিবন্ধিত হয়েছে।</value></data>
   <data name="Usuário exibido com sucesso." xml:space="preserve"><value>ব্যবহারকারী সফলভাবে পাওয়া গেছে।</value></data>
+  <data name="Login com Google inválido." xml:space="preserve"><value>Google লগইন অবৈধ।</value></data>
+  <data name="O token do Google é obrigatório." xml:space="preserve"><value>Google টোকেন আবশ্যক।</value></data>
 </root>

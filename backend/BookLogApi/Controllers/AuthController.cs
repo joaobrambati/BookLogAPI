@@ -37,4 +37,15 @@ public class AuthController : ControllerBase
         return Ok(response);
     }
 
+    // Login e cadastro pelo Google: se for o primeiro acesso, cria o usuário
+    [HttpPost("google")]
+    public async Task<IActionResult> LoginGoogle([FromBody] GoogleLoginDto dto)
+    {
+        var response = await _service.LoginGoogle(dto);
+
+        if (!response.Status) return Unauthorized(response);
+
+        return Ok(response);
+    }
+
 }

@@ -1,5 +1,7 @@
 ﻿using Infrastructure.Email.Implementations;
 using Infrastructure.Email.Interfaces;
+using Infrastructure.Google.Implementations;
+using Infrastructure.Google.Interfaces;
 using Infrastructure.Repositories.Implementations;
 using Infrastructure.Repositories.Interfaces;
 using Infrastructure.Storage.Implementations;
@@ -25,6 +27,8 @@ public static class DependencyInjection
         services.AddOptions<ResendClientOptions>()
             .Configure<IConfiguration>((options, configuration) => options.ApiToken = configuration["Resend:ApiToken"] ?? string.Empty);
         services.AddScoped<IEnvioEmailService, ResendEnvioEmailService>();
+
+        services.AddScoped<IGoogleAuthService, GoogleAuthService>();
 
         return services;
     }

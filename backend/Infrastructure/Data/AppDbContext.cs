@@ -17,5 +17,10 @@ public class AppDbContext : DbContext
         modelBuilder.Entity<Usuario>()
             .HasIndex(u => u.Email)
             .IsUnique();
+
+        // Uma conta Google só pode estar ligada a um usuário (vários usuários sem Google, com null, é permitido)
+        modelBuilder.Entity<Usuario>()
+            .HasIndex(u => u.GoogleId)
+            .IsUnique();
     }
 }

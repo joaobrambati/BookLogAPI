@@ -48,4 +48,6 @@
   <data name="Usuário atualizado com sucesso." xml:space="preserve"><value>Pengguna berhasil diperbarui.</value></data>
   <data name="Usuário cadastrado com sucesso." xml:space="preserve"><value>Pengguna berhasil terdaftar.</value></data>
   <data name="Usuário exibido com sucesso." xml:space="preserve"><value>Pengguna berhasil diambil.</value></data>
+  <data name="Login com Google inválido." xml:space="preserve"><value>Login dengan Google tidak valid.</value></data>
+  <data name="O token do Google é obrigatório." xml:space="preserve"><value>Token Google wajib diisi.</value></data>
 </root>

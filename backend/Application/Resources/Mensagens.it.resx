@@ -48,4 +48,6 @@
   <data name="Usuário atualizado com sucesso." xml:space="preserve"><value>Utente aggiornato con successo.</value></data>
   <data name="Usuário cadastrado com sucesso." xml:space="preserve"><value>Utente registrato con successo.</value></data>
   <data name="Usuário exibido com sucesso." xml:space="preserve"><value>Utente recuperato con successo.</value></data>
+  <data name="Login com Google inválido." xml:space="preserve"><value>Accesso con Google non valido.</value></data>
+  <data name="O token do Google é obrigatório." xml:space="preserve"><value>Il token di Google è obbligatorio.</value></data>
 </root>

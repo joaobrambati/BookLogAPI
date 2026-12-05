@@ -7,4 +7,5 @@ public interface IAuthService
 {
     Task<Response<AuthResponseDto>> Registrar(RegistrarDto dto);
     Task<Response<AuthResponseDto>> Login(LoginDto dto);
+    Task<Response<AuthResponseDto>> LoginGoogle(GoogleLoginDto dto);
 }

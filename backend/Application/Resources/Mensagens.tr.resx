@@ -48,4 +48,6 @@
   <data name="Usuário atualizado com sucesso." xml:space="preserve"><value>Kullanıcı başarıyla güncellendi.</value></data>
   <data name="Usuário cadastrado com sucesso." xml:space="preserve"><value>Kullanıcı başarıyla kaydedildi.</value></data>
   <data name="Usuário exibido com sucesso." xml:space="preserve"><value>Kullanıcı başarıyla getirildi.</value></data>
+  <data name="Login com Google inválido." xml:space="preserve"><value>Geçersiz Google girişi.</value></data>
+  <data name="O token do Google é obrigatório." xml:space="preserve"><value>Google belirteci zorunludur.</value></data>
 </root>

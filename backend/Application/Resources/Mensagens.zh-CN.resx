@@ -48,4 +48,6 @@
   <data name="Usuário atualizado com sucesso." xml:space="preserve"><value>用户信息更新成功。</value></data>
   <data name="Usuário cadastrado com sucesso." xml:space="preserve"><value>用户注册成功。</value></data>
   <data name="Usuário exibido com sucesso." xml:space="preserve"><value>用户信息获取成功。</value></data>
+  <data name="Login com Google inválido." xml:space="preserve"><value>Google 登录无效。</value></data>
+  <data name="O token do Google é obrigatório." xml:space="preserve"><value>Google 令牌为必填项。</value></data>
 </root>

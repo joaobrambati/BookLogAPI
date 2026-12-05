@@ -20,6 +20,9 @@ public class UsuarioRepository : IUsuarioRepository
     public async Task<Usuario?> GetByEmail(string email)
         => await _context.Usuarios.FirstOrDefaultAsync(u => u.Email == email);
 
+    public async Task<Usuario?> GetByGoogleId(string googleId)
+        => await _context.Usuarios.FirstOrDefaultAsync(u => u.GoogleId == googleId);
+
     public async Task Create(Usuario usuario)
         => await _context.Usuarios.AddAsync(usuario);
 
