@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="subject" xml:space="preserve"><value>欢迎来到 BookLog，{0}！📚</value></data>
+  <data name="preheader" xml:space="preserve"><value>你的账户已准备就绪。来看看如何用好你的阅读日记。</value></data>
+  <data name="tagline" xml:space="preserve"><value>你的私人阅读日记</value></data>
+  <data name="greeting" xml:space="preserve"><value>你好，{0}！很高兴你的加入。</value></data>
+  <data name="intro" xml:space="preserve"><value>你的 BookLog 账户已准备就绪。从现在起，你拥有一本专属的阅读日记，可以记录每本书从开始到读完的全过程。</value></data>
+  <data name="stepsTitle" xml:space="preserve"><value>从这里开始</value></data>
+  <data name="step1Title" xml:space="preserve"><value>添加你的图书</value></data>
+  <data name="step1Text" xml:space="preserve"><value>添加封面、作者和阅读状态，并为读过的书打星评分。</value></data>
+  <data name="step2Title" xml:space="preserve"><value>使用计时器</value></data>
+  <data name="step2Text" xml:space="preserve"><value>选择图书、设定时间，记录每一次阅读。</value></data>
+  <data name="step3Title" xml:space="preserve"><value>设定每周目标</value></data>
+  <data name="step3Text" xml:space="preserve"><value>在“个人资料”中设定每周想读多久，并在 Dashboard 查看进度。</value></data>
+  <data name="button" xml:space="preserve"><value>打开 BookLog</value></data>
+  <data name="footerReason" xml:space="preserve"><value>你收到这封邮件，是因为你使用 {0} 注册了 BookLog 账户。</value></data>
+  <data name="footerIgnore" xml:space="preserve"><value>如果不是你本人操作，请忽略此邮件。</value></data>
+</root>

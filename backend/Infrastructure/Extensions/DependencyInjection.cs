@@ -1,8 +1,12 @@
-﻿using Infrastructure.Repositories.Implementations;
+﻿using Infrastructure.Email.Implementations;
+using Infrastructure.Email.Interfaces;
+using Infrastructure.Repositories.Implementations;
 using Infrastructure.Repositories.Interfaces;
 using Infrastructure.Storage.Implementations;
 using Infrastructure.Storage.Interfaces;
+using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
+using Resend;
 
 namespace Infrastructure.Extensions;
 
@@ -15,6 +19,12 @@ public static class DependencyInjection
         services.AddScoped<ISessaoLeituraRepository, SessaoLeituraRepository>();
 
         services.AddHttpClient<IArmazenamentoService, SupabaseArmazenamentoService>();
+
+        // Resend: a chave vem da configuração (Resend:ApiToken, no user-secrets)
+        services.AddResend(_ => { });
+        services.AddOptions<ResendClientOptions>()
+            .Configure<IConfiguration>((options, configuration) => options.ApiToken = configuration["Resend:ApiToken"] ?? string.Empty);
+        services.AddScoped<IEnvioEmailService, ResendEnvioEmailService>();
 
         return services;
     }

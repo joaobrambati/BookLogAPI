@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="subject" xml:space="preserve"><value>Willkommen bei BookLog, {0}! 📚</value></data>
+  <data name="preheader" xml:space="preserve"><value>Dein Konto ist bereit. So holst du das Beste aus deinem Lesetagebuch heraus.</value></data>
+  <data name="tagline" xml:space="preserve"><value>Dein persönliches Lesetagebuch</value></data>
+  <data name="greeting" xml:space="preserve"><value>Hallo {0}! Schön, dass du da bist.</value></data>
+  <data name="intro" xml:space="preserve"><value>Dein BookLog-Konto ist bereit. Ab jetzt hast du ein eigenes Lesetagebuch, mit dem du jedes Buch von Anfang bis Ende begleiten kannst.</value></data>
+  <data name="stepsTitle" xml:space="preserve"><value>So legst du los</value></data>
+  <data name="step1Title" xml:space="preserve"><value>Füge deine Bücher hinzu</value></data>
+  <data name="step1Text" xml:space="preserve"><value>Ergänze Cover, Autor und Status und bewerte Gelesenes mit Sternen.</value></data>
+  <data name="step2Title" xml:space="preserve"><value>Nutze den Timer</value></data>
+  <data name="step2Text" xml:space="preserve"><value>Wähle ein Buch, stelle die Zeit ein und speichere jede Lesesitzung.</value></data>
+  <data name="step3Title" xml:space="preserve"><value>Lege dein Wochenziel fest</value></data>
+  <data name="step3Text" xml:space="preserve"><value>Wähle im Profil, wie viel Zeit du pro Woche lesen möchtest, und verfolge deinen Fortschritt im Dashboard.</value></data>
+  <data name="button" xml:space="preserve"><value>BookLog öffnen</value></data>
+  <data name="footerReason" xml:space="preserve"><value>Du erhältst diese E-Mail, weil du mit {0} ein BookLog-Konto erstellt hast.</value></data>
+  <data name="footerIgnore" xml:space="preserve"><value>Wenn du das nicht warst, kannst du diese Nachricht ignorieren.</value></data>
+</root>

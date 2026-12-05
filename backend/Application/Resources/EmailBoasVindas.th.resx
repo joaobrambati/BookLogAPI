@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="subject" xml:space="preserve"><value>ยินดีต้อนรับสู่ BookLog คุณ{0}! 📚</value></data>
+  <data name="preheader" xml:space="preserve"><value>บัญชีของคุณพร้อมใช้งานแล้ว มาดูวิธีใช้บันทึกการอ่านให้คุ้มค่าที่สุด</value></data>
+  <data name="tagline" xml:space="preserve"><value>บันทึกการอ่านส่วนตัวของคุณ</value></data>
+  <data name="greeting" xml:space="preserve"><value>สวัสดีคุณ{0}! ยินดีที่ได้คุณมาร่วมด้วย</value></data>
+  <data name="intro" xml:space="preserve"><value>บัญชี BookLog ของคุณพร้อมแล้ว จากนี้คุณมีบันทึกการอ่านเป็นของตัวเอง เพื่อติดตามหนังสือทุกเล่มตั้งแต่ต้นจนจบ</value></data>
+  <data name="stepsTitle" xml:space="preserve"><value>เริ่มต้นจากตรงไหน</value></data>
+  <data name="step1Title" xml:space="preserve"><value>เพิ่มหนังสือของคุณ</value></data>
+  <data name="step1Text" xml:space="preserve"><value>ใส่ปก ผู้เขียน และสถานะ แล้วให้ดาวหนังสือที่คุณอ่านแล้ว</value></data>
+  <data name="step2Title" xml:space="preserve"><value>ใช้ตัวจับเวลา</value></data>
+  <data name="step2Text" xml:space="preserve"><value>เลือกหนังสือ ตั้งเวลา และบันทึกทุกช่วงเวลาการอ่าน</value></data>
+  <data name="step3Title" xml:space="preserve"><value>ตั้งเป้าหมายรายสัปดาห์</value></data>
+  <data name="step3Text" xml:space="preserve"><value>ในหน้าโปรไฟล์ เลือกเวลาที่อยากอ่านต่อสัปดาห์ และติดตามความคืบหน้าใน Dashboard</value></data>
+  <data name="button" xml:space="preserve"><value>เปิด BookLog</value></data>
+  <data name="footerReason" xml:space="preserve"><value>คุณได้รับอีเมลนี้เพราะคุณสร้างบัญชี BookLog ด้วย {0}</value></data>
+  <data name="footerIgnore" xml:space="preserve"><value>หากไม่ใช่คุณ สามารถเพิกเฉยต่อข้อความนี้ได้</value></data>
+</root>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="subject" xml:space="preserve"><value>Selamat datang di BookLog, {0}! 📚</value></data>
+  <data name="preheader" xml:space="preserve"><value>Akunmu sudah siap. Lihat cara memaksimalkan jurnal bacaanmu.</value></data>
+  <data name="tagline" xml:space="preserve"><value>Jurnal bacaan pribadimu</value></data>
+  <data name="greeting" xml:space="preserve"><value>Halo, {0}! Senang kamu bergabung.</value></data>
+  <data name="intro" xml:space="preserve"><value>Akun BookLog-mu sudah siap. Mulai sekarang kamu punya jurnal bacaan sendiri untuk mengikuti setiap buku dari awal sampai akhir.</value></data>
+  <data name="stepsTitle" xml:space="preserve"><value>Mulai dari sini</value></data>
+  <data name="step1Title" xml:space="preserve"><value>Tambahkan bukumu</value></data>
+  <data name="step1Text" xml:space="preserve"><value>Tambahkan sampul, penulis, dan status, lalu beri bintang untuk buku yang sudah kamu baca.</value></data>
+  <data name="step2Title" xml:space="preserve"><value>Gunakan timer</value></data>
+  <data name="step2Text" xml:space="preserve"><value>Pilih buku, atur waktu, dan catat setiap sesi membaca.</value></data>
+  <data name="step3Title" xml:space="preserve"><value>Tetapkan target mingguan</value></data>
+  <data name="step3Text" xml:space="preserve"><value>Di Profil, pilih berapa lama kamu ingin membaca setiap minggu dan pantau progresnya di Dashboard.</value></data>
+  <data name="button" xml:space="preserve"><value>Buka BookLog</value></data>
+  <data name="footerReason" xml:space="preserve"><value>Kamu menerima email ini karena membuat akun BookLog dengan {0}.</value></data>
+  <data name="footerIgnore" xml:space="preserve"><value>Jika itu bukan kamu, abaikan saja pesan ini.</value></data>
+</root>

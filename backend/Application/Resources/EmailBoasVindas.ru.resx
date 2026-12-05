@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="subject" xml:space="preserve"><value>Добро пожаловать в BookLog, {0}! 📚</value></data>
+  <data name="preheader" xml:space="preserve"><value>Ваш аккаунт готов. Узнайте, как пользоваться дневником чтения.</value></data>
+  <data name="tagline" xml:space="preserve"><value>Ваш личный дневник чтения</value></data>
+  <data name="greeting" xml:space="preserve"><value>Здравствуйте, {0}! Рады видеть вас.</value></data>
+  <data name="intro" xml:space="preserve"><value>Ваш аккаунт BookLog готов. Теперь у вас есть собственный дневник чтения, чтобы следить за каждой книгой от начала до конца.</value></data>
+  <data name="stepsTitle" xml:space="preserve"><value>С чего начать</value></data>
+  <data name="step1Title" xml:space="preserve"><value>Добавьте свои книги</value></data>
+  <data name="step1Text" xml:space="preserve"><value>Укажите обложку, автора и статус и оцените прочитанное звёздами.</value></data>
+  <data name="step2Title" xml:space="preserve"><value>Используйте таймер</value></data>
+  <data name="step2Text" xml:space="preserve"><value>Выберите книгу, задайте время и записывайте каждый сеанс чтения.</value></data>
+  <data name="step3Title" xml:space="preserve"><value>Установите недельную цель</value></data>
+  <data name="step3Text" xml:space="preserve"><value>В профиле выберите, сколько времени хотите читать в неделю, и следите за прогрессом в разделе Dashboard.</value></data>
+  <data name="button" xml:space="preserve"><value>Открыть BookLog</value></data>
+  <data name="footerReason" xml:space="preserve"><value>Вы получили это письмо, потому что создали аккаунт BookLog с адресом {0}.</value></data>
+  <data name="footerIgnore" xml:space="preserve"><value>Если это были не вы, просто проигнорируйте это сообщение.</value></data>
+</root>

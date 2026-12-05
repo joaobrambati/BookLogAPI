@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="subject" xml:space="preserve"><value>Chào mừng bạn đến với BookLog, {0}! 📚</value></data>
+  <data name="preheader" xml:space="preserve"><value>Tài khoản của bạn đã sẵn sàng. Xem cách tận dụng tối đa nhật ký đọc sách của bạn.</value></data>
+  <data name="tagline" xml:space="preserve"><value>Nhật ký đọc sách của riêng bạn</value></data>
+  <data name="greeting" xml:space="preserve"><value>Xin chào {0}! Rất vui khi có bạn ở đây.</value></data>
+  <data name="intro" xml:space="preserve"><value>Tài khoản BookLog của bạn đã sẵn sàng. Từ giờ bạn có một cuốn nhật ký đọc sách của riêng mình để theo dõi từng cuốn sách từ đầu đến cuối.</value></data>
+  <data name="stepsTitle" xml:space="preserve"><value>Bắt đầu từ đâu</value></data>
+  <data name="step1Title" xml:space="preserve"><value>Thêm sách của bạn</value></data>
+  <data name="step1Text" xml:space="preserve"><value>Thêm ảnh bìa, tác giả và trạng thái, rồi chấm sao cho những cuốn bạn đã đọc.</value></data>
+  <data name="step2Title" xml:space="preserve"><value>Dùng bộ hẹn giờ</value></data>
+  <data name="step2Text" xml:space="preserve"><value>Chọn sách, đặt thời gian và ghi lại từng phiên đọc.</value></data>
+  <data name="step3Title" xml:space="preserve"><value>Đặt mục tiêu hằng tuần</value></data>
+  <data name="step3Text" xml:space="preserve"><value>Trong Hồ sơ, chọn thời gian bạn muốn đọc mỗi tuần và theo dõi tiến độ trên Dashboard.</value></data>
+  <data name="button" xml:space="preserve"><value>Mở BookLog</value></data>
+  <data name="footerReason" xml:space="preserve"><value>Bạn nhận được email này vì đã tạo tài khoản BookLog bằng {0}.</value></data>
+  <data name="footerIgnore" xml:space="preserve"><value>Nếu không phải bạn, hãy bỏ qua tin nhắn này.</value></data>
+</root>

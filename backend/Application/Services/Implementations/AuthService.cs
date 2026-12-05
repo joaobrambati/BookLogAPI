@@ -17,14 +17,16 @@ public class AuthService : IAuthService
     private readonly IPasswordHasher<Usuario> _passwordHasher;
     private readonly IMapper _mapper;
     private readonly IStringLocalizer<Mensagens> _localizer;
+    private readonly IFilaEmail _filaEmail;
 
-    public AuthService(IUsuarioRepository usuarioRepository, ITokenService tokenService, IPasswordHasher<Usuario> passwordHasher, IMapper mapper, IStringLocalizer<Mensagens> localizer)
+    public AuthService(IUsuarioRepository usuarioRepository, ITokenService tokenService, IPasswordHasher<Usuario> passwordHasher, IMapper mapper, IStringLocalizer<Mensagens> localizer, IFilaEmail filaEmail)
     {
         _usuarioRepository = usuarioRepository;
         _tokenService = tokenService;
         _passwordHasher = passwordHasher;
         _mapper = mapper;
         _localizer = localizer;
+        _filaEmail = filaEmail;
     }
 
     public async Task<Response<AuthResponseDto>> Registrar(RegistrarDto dto)
@@ -43,6 +45,9 @@ public class AuthService : IAuthService
 
             await _usuarioRepository.Create(usuario);
             await _usuarioRepository.SaveChangesAsync();
+
+            // Só enfileira: o envio é feito em segundo plano e uma falha no e-mail não afeta o cadastro
+            _filaEmail.EnfileirarBoasVindas(usuario);
 
             return Response<AuthResponseDto>.Success(GerarResposta(usuario), _localizer["Usuário cadastrado com sucesso."]);
         }

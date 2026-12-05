@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="subject" xml:space="preserve"><value>BookLog'a hoş geldin, {0}! 📚</value></data>
+  <data name="preheader" xml:space="preserve"><value>Hesabın hazır. Okuma günlüğünden en iyi şekilde nasıl yararlanacağını keşfet.</value></data>
+  <data name="tagline" xml:space="preserve"><value>Kişisel okuma günlüğün</value></data>
+  <data name="greeting" xml:space="preserve"><value>Merhaba {0}! Aramıza katıldığın için çok mutluyuz.</value></data>
+  <data name="intro" xml:space="preserve"><value>BookLog hesabın hazır. Artık her kitabı baştan sona takip edebileceğin sana özel bir okuma günlüğün var.</value></data>
+  <data name="stepsTitle" xml:space="preserve"><value>Nereden başlamalı</value></data>
+  <data name="step1Title" xml:space="preserve"><value>Kitaplarını ekle</value></data>
+  <data name="step1Text" xml:space="preserve"><value>Kapak, yazar ve durum ekle; okuduklarını yıldızlarla puanla.</value></data>
+  <data name="step2Title" xml:space="preserve"><value>Zamanlayıcıyı kullan</value></data>
+  <data name="step2Text" xml:space="preserve"><value>Kitabı seç, süreyi belirle ve her okuma oturumunu kaydet.</value></data>
+  <data name="step3Title" xml:space="preserve"><value>Haftalık hedefini belirle</value></data>
+  <data name="step3Text" xml:space="preserve"><value>Profil'de haftada ne kadar okumak istediğini seç ve ilerlemeni Dashboard'da takip et.</value></data>
+  <data name="button" xml:space="preserve"><value>BookLog'u aç</value></data>
+  <data name="footerReason" xml:space="preserve"><value>Bu e-postayı, {0} adresiyle bir BookLog hesabı oluşturduğun için aldın.</value></data>
+  <data name="footerIgnore" xml:space="preserve"><value>Bu sen değilsen, bu mesajı yok sayabilirsin.</value></data>
+</root>

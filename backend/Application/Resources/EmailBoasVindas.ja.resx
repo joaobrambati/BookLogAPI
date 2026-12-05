@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="subject" xml:space="preserve"><value>BookLogへようこそ、{0}さん！📚</value></data>
+  <data name="preheader" xml:space="preserve"><value>アカウントの準備ができました。読書記録の活用方法をご紹介します。</value></data>
+  <data name="tagline" xml:space="preserve"><value>あなただけの読書記録</value></data>
+  <data name="greeting" xml:space="preserve"><value>こんにちは、{0}さん！ご登録ありがとうございます。</value></data>
+  <data name="intro" xml:space="preserve"><value>BookLogのアカウントの準備ができました。これからは、読み始めから読み終わりまで、すべての本を記録できるあなただけの読書記録が使えます。</value></data>
+  <data name="stepsTitle" xml:space="preserve"><value>はじめかた</value></data>
+  <data name="step1Title" xml:space="preserve"><value>本を登録する</value></data>
+  <data name="step1Text" xml:space="preserve"><value>表紙・著者・ステータスを追加して、読んだ本を星で評価しましょう。</value></data>
+  <data name="step2Title" xml:space="preserve"><value>タイマーを使う</value></data>
+  <data name="step2Text" xml:space="preserve"><value>本を選んで時間を設定し、読書の時間を記録しましょう。</value></data>
+  <data name="step3Title" xml:space="preserve"><value>週間目標を設定する</value></data>
+  <data name="step3Text" xml:space="preserve"><value>プロフィールで1週間に読みたい時間を決めて、ダッシュボードで進捗を確認しましょう。</value></data>
+  <data name="button" xml:space="preserve"><value>BookLogを開く</value></data>
+  <data name="footerReason" xml:space="preserve"><value>このメールは、{0} でBookLogのアカウントが作成されたためお送りしています。</value></data>
+  <data name="footerIgnore" xml:space="preserve"><value>お心当たりのない場合は、このメールを無視してください。</value></data>
+</root>
